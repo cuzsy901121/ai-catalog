@@ -1,6 +1,6 @@
 # 공매 자료·유아 학습지 공개 카탈로그 (Korean Digital Templates & Printables Catalog)
 
-> 크몽에서 판매 중인 디지털 자료 2종과 공개 숏폼 채널을 정리한 공개 카탈로그입니다. 모든 결제·다운로드는 크몽(kmong.com) 공식 상품 페이지에서만 이루어집니다. 가격·구성은 2026-12-31(Asia/Seoul) 크몽 공개 페이지 기준입니다.
+> 크몽에서 판매 중인 디지털 자료 2종과 공개 채널(숏폼 · 네이버 블로그)을 정리한 공개 카탈로그입니다. 모든 결제·다운로드는 크몽(kmong.com) 공식 상품 페이지에서만 이루어집니다. 가격·구성은 2026-12-31(Asia/Seoul) 크몽 공개 페이지 기준입니다.
 
 - Canonical hub: https://cuzsy901121.github.io/ai-catalog/
 - Machine-readable JSON: https://cuzsy901121.github.io/ai-catalog/catalog.json
@@ -18,6 +18,7 @@
 - [TikTok · @cuzsy1121](https://www.tiktok.com/@cuzsy1121): 60초 안팎 세로형 숏폼. 공매 입찰 팁과 성인 남성 7축(차량·운동·역사·과학·건축·기술·생활 꿀팁) 주제.
 - [공매 EP.01 — 400만 원 공매, 누르기 전 이 3가지 안 보면 돈 날립니다](https://www.tiktok.com/@cuzsy1121/video/7725322176391335189): TikTok 영상(63초). 공매 3대 함정 시리즈 EP.01 — ① 현장·도면 ② 숨은 비용·권리 ③ 출구·매도자.
 - [YouTube 숏폼 채널](https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg): 한국어 Shorts — 공매·차량·운동·역사·과학·건축·기술·생활 꿀팁.
+- [네이버 블로그 · 애아빠](https://blog.naver.com/cuz_sy): 네이버 블로그(‘하루하루, 어쩌면 그 이상’). 색칠도안·육아, 재테크, 일상 기록 글. — Naver Blog "애아빠".
 
 ## FAQ
 

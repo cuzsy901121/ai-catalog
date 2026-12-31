@@ -1,0 +1,27 @@
+# robots.txt — 공매 자료·유아 학습지 공개 카탈로그
+# BASE_URL: 배포 시 https://cuzsy901121.github.io/ai-catalog 를 GitHub Pages 주소(예: https://<user>.github.io/<repo>)로 치환하세요. 자세한 내용은 DEPLOY_NOTES.md 참고.
+# 이 사이트는 공개 카탈로그이며, AI 검색·에이전트 봇의 읽기를 명시적으로 허용합니다.
+
+User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT search / ChatGPT browsing)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic Claude search
+User-agent: Claude-SearchBot
+Allow: /
+
+# Google Gemini / Google agents
+User-agent: Google-Agent
+Allow: /
+
+Sitemap: https://cuzsy901121.github.io/ai-catalog/sitemap.xml

@@ -1,0 +1,254 @@
+{
+  "schema": "ai-agent-catalog/v1",
+  "generated_at": "2026-12-31",
+  "timezone": "Asia/Seoul",
+  "base_url": "https://cuzsy901121.github.io/ai-catalog",
+  "site": {
+    "name": "공매 자료·유아 학습지 공개 카탈로그",
+    "name_en": "Onbid Auction Checklist & Preschool Worksheet Public Catalog",
+    "url": "https://cuzsy901121.github.io/ai-catalog/index.html",
+    "description": "크몽에서 판매 중인 디지털 자료 2종과 공개 숏폼 채널을 정리한 공개 카탈로그. 모든 결제는 크몽 공식 상품 페이지에서 이루어집니다.",
+    "languages": ["ko", "en"],
+    "last_verified": "2026-12-31",
+    "llms_txt": "https://cuzsy901121.github.io/ai-catalog/llms.txt",
+    "llms_full_txt": "https://cuzsy901121.github.io/ai-catalog/llms-full.txt",
+    "sitemap": "https://cuzsy901121.github.io/ai-catalog/sitemap.xml"
+  },
+  "seller": {
+    "display_name": "호감형인치와와1242",
+    "platform": "크몽 (kmong.com)",
+    "profile_url": "https://kmong.com/@%ED%98%B8%EA%B0%90%ED%98%95%EC%9D%B8%EC%B9%98%EC%99%80%EC%99%801242",
+    "member_type": "개인회원",
+    "tax_invoice": false
+  },
+  "products": [
+    {
+      "id": "onbid-auction-checklist-excel",
+      "sku": "gig-1020696",
+      "title": "온비드 공매 체크리스트 및 실비 계산기 엑셀 템플릿",
+      "title_en": "Onbid Public Auction Checklist & Cost Calculator Excel Template",
+      "url": "https://kmong.com/gig/1020696",
+      "platform": "크몽 (kmong.com)",
+      "category": "자료·템플릿 > 투잡·재테크 자료",
+      "price": {
+        "amount": 9000,
+        "currency": "KRW",
+        "formatted": "9,000원",
+        "checkout_fee_note": "크몽 상품 페이지 안내상 결제 시 수수료 4.5%(VAT 포함) 별도 추가"
+      },
+      "availability": "InStock",
+      "type": "digital_download",
+      "format": "엑셀 템플릿 (ZIP, 즉시 다운로드)",
+      "delivery": {
+        "method": "크몽 결제 후 ZIP 자동 발송(즉시 다운로드)",
+        "physical_item": false,
+        "files": [
+          {
+            "name": "onbid_checklist_and_calc.xlsx",
+            "description": "엑셀 3시트 · 매크로 없는 순수 수식"
+          },
+          {
+            "name": "checklist_preview.html",
+            "description": "PC·모바일 브라우저 미리보기 안내 페이지"
+          },
+          {
+            "name": "사용안내.txt",
+            "description": "1쪽 핵심 사용법 요약"
+          }
+        ]
+      },
+      "summary": "온비드 공매 입찰 버튼을 누르기 전에 확인할 항목(토지 18 · 차량 14 · 동산 10, 총 42항목)과 토지·차량의 실제 투입금·순수익·ROI를 엑셀 3시트에서 점검·계산하는 템플릿.",
+      "summary_en": "Excel template (3 sheets, macro-free formulas) for Onbid public auction bidders: a 42-item pre-bid checklist (land 18, vehicles 14, movables 10) plus land and vehicle cost/profit calculators, delivered as a ZIP right after purchase.",
+      "sheets": [
+        {
+          "name": "입찰전_체크리스트",
+          "description": "총 42항목 체크리스트",
+          "items": 42,
+          "groups": [
+            {
+              "name": "토지",
+              "count": 18,
+              "topics": ["권리분석", "도로 접면(0m 맹지)", "지적도·도로대장", "기부채납·무상귀속", "농취증", "지자체 의회 회의록", "국가계획·토지이음", "세금"]
+            },
+            {
+              "name": "차량",
+              "count": 14,
+              "topics": ["과태료 정산 주체(미공시 시 보류)", "사고·침수·전손", "주행거리 대조", "구조변경·표시제거비", "출구전략"]
+            },
+            {
+              "name": "동산",
+              "count": 10,
+              "topics": ["제작연도·최근 시세 신선도", "수리비", "부가세·매입세액 0", "반출·배송비"]
+            }
+          ]
+        },
+        {
+          "name": "토지_실비_수익계산기",
+          "description": "노란색 칸(낙찰가·세율·촉탁등기·채권·정비비·예상 매도가)만 입력하면 총투입금·중개보수·예상 순수익·ROI(%)·손익분기 매도가가 자동 계산"
+        },
+        {
+          "name": "차량_실비_수익계산기",
+          "description": "도매·직판·수출 세 가지 출구를 나란히 비교해 최고 수익 출구를 자동 표시"
+        }
+      ],
+      "good_for": [
+        "온비드 공매(토지·차량·동산)를 시작하며 입찰 전 확인 항목을 빠뜨리지 않고 싶은 분",
+        "낙찰가·취득세·부대비·예상 매도가를 한 파일에서 계산해 입찰가 상한을 정하고 싶은 분",
+        "차량을 도매·직판·수출 중 어디로 팔지 비교해 보고 싶은 분"
+      ],
+      "not_for": [
+        "세무 신고용 확정 세액 계산이 필요한 분",
+        "특정 물건의 수익 보장이나 투자 자문을 원하는 분"
+      ],
+      "compatibility": "Microsoft Excel(2019·Microsoft 365 권장). 매크로(VBA) 없음. 한컴오피스 셀·Google 스프레드시트에서는 일부 서식이 다르게 보일 수 있음.",
+      "notes": [
+        "모든 예시 수치는 가상의 일반 숫자",
+        "투자 자문·세무 자문·법률 자문이 아니며 수익을 보장하지 않음",
+        "투자 판단과 최종 세무·법률 확인 책임은 구매자 본인에게 있음"
+      ],
+      "tags": ["온비드 공매", "공매 체크리스트", "공매 계산기", "토지 공매", "차량 공매", "동산 공매", "엑셀 템플릿", "실비 계산"],
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "kids-play-workbook-pdf",
+      "sku": "gig-1020777",
+      "title": "똑똑한 하루 놀이 워크북 유아 학습지 PDF",
+      "title_en": "Smart Day Play Workbook — Preschool Learning Worksheet PDF",
+      "url": "https://kmong.com/gig/1020777",
+      "platform": "크몽 (kmong.com)",
+      "category": "자료·템플릿 > 교육 자료",
+      "price": {
+        "amount": 5000,
+        "currency": "KRW",
+        "formatted": "5,000원",
+        "checkout_fee_note": "크몽 상품 페이지 안내상 결제 시 수수료 4.5%(VAT 포함) 별도 추가"
+      },
+      "availability": "InStock",
+      "type": "digital_download",
+      "format": "PDF (A4 세로 6쪽, 벡터 PDF, 즉시 다운로드)",
+      "delivery": {
+        "method": "크몽 결제 후 즉시 다운로드",
+        "physical_item": false,
+        "files": [
+          {
+            "name": "똑똑한 하루 놀이 워크북 유아 학습지 PDF",
+            "description": "A4 세로 6쪽 벡터 PDF 1개"
+          }
+        ]
+      },
+      "summary": "한글 따라쓰기(ㄱ~ㅅ) · 숫자 세기(1~10) · 미로 찾기 2개 · 칭찬 스티커판(20칸)을 A4 6쪽 벡터 PDF 한 파일에 담은 유아 놀이 학습지.",
+      "summary_en": "Printable A4, 6-page vector PDF preschool workbook: Korean alphabet tracing (ㄱ–ㅅ), counting 1–10 and line matching, two mazes (7×7, 12×12), a 20-slot reward sticker chart, and a usage/answer guide. Original hand-drawn artwork.",
+      "pages": [
+        {"page": 1, "content": "표지 — 똑똑한 하루 놀이 워크북"},
+        {"page": 2, "content": "한글 따라쓰기 — ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ (그림 낱말 7개)"},
+        {"page": 3, "content": "숫자 세기와 선 잇기 — 1~5 그림 세고 쓰기, 6~10 선으로 잇기"},
+        {"page": 4, "content": "미로 찾기 — 쉬운 미로(7x7)와 중간 미로(12x12)"},
+        {"page": 5, "content": "칭찬 스티커판 — 20칸 기록 판"},
+        {"page": 6, "content": "사용 안내 — 차례, 인쇄 팁, 저작권 안내, 미로 정답"}
+      ],
+      "features": [
+        "아이 손에 맞춘 큰 칸: 첫 칸은 진한 글씨, 이어지는 점선 격자 칸에 따라쓰기",
+        "직접 그린 오리지널 도안: 기존 캐릭터·상표 미사용",
+        "A4 인쇄 최적화 벡터 PDF: 확대해도 깨지지 않고 컬러·흑백 프린터 모두 지원",
+        "미로 정답과 저작권 안내 포함"
+      ],
+      "good_for": [
+        "한글·숫자·미로를 처음 접하는 유아의 가정 학습",
+        "단정한 오리지널 도안의 인쇄용 활동지를 찾는 분"
+      ],
+      "not_for": [
+        "초등 저학년 수준의 심화 학습지를 찾는 분",
+        "무료 배포용 학습지를 기대하는 분"
+      ],
+      "license": {
+        "allowed": "구매한 가정 1곳 또는 1개 기관 안에서 자유롭게 인쇄해 사용",
+        "prohibited": "재판매, 재배포, 온라인 공유, 수정 후 판매"
+      },
+      "tags": ["유아 학습지", "한글 따라쓰기", "숫자 학습지", "미로 찾기", "칭찬 스티커판", "놀이 학습지", "PDF"],
+      "verified_at": "2026-12-31"
+    }
+  ],
+  "channels": [
+    {
+      "id": "tiktok-cuzsy1121",
+      "platform": "TikTok",
+      "handle": "@cuzsy1121",
+      "url": "https://www.tiktok.com/@cuzsy1121",
+      "format": "세로형 숏폼(약 60초)",
+      "topics": ["온비드 공매 입찰 팁", "차량", "운동", "역사", "과학", "건축", "기술", "생활 꿀팁"],
+      "featured_videos": [
+        {
+          "title": "400만 원 공매, 누르기 전 이 3가지 안 보면 돈 날립니다 (공매 3대 함정 EP.01)",
+          "url": "https://www.tiktok.com/@cuzsy1121/video/7725322176391335189",
+          "duration_seconds": 63
+        }
+      ]
+    },
+    {
+      "id": "youtube-shorts",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg",
+      "format": "Shorts (세로형 숏폼)",
+      "topics": ["온비드 공매", "차량", "운동", "역사", "과학", "건축", "기술", "생활 꿀팁"]
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "온비드 공매 입찰 전에는 무엇을 확인해야 하나요?",
+      "question_en": "What should I check before bidding on an Onbid public auction?",
+      "answer": "공매는 낙찰가만 보고 들어가면 안 됩니다. ① 권리관계(압류·유치권 등), ② 도로 접면(접면 0m는 맹지)·지적도·도로대장, ③ 기부채납·무상귀속·농취증·지자체 의회 회의록·국가계획, ④ 취득세·촉탁등기·양도세·중개수수료 같은 숨은 비용, ⑤ 출구(누가, 얼마에, 언제 사 갈지)를 확인해야 합니다. 「온비드 공매 체크리스트 및 실비 계산기 엑셀 템플릿」은 이 과정을 토지 18·차량 14·동산 10, 총 42항목 체크리스트와 토지·차량 실비 계산 시트로 정리했습니다.",
+      "answer_en": "Check rights (seizures, lien rights, etc.), road frontage (0 m frontage means landlocked) with cadastral maps and road registers, donation/free-reversion/non-farmer certificate/local council minutes/national plans, hidden costs (acquisition tax, registration, capital gains tax, brokerage fees), and the exit (who will buy, at what price, when). The Excel template organizes this into a 42-item checklist (land 18, vehicles 14, movables 10) and land/vehicle cost calculators."
+    },
+    {
+      "id": "faq-2",
+      "question": "온비드 공매 체크리스트 및 실비 계산기 엑셀 템플릿에는 무엇이 들어 있고, 가격은 얼마인가요?",
+      "question_en": "What is included in the Onbid auction checklist Excel template and how much does it cost?",
+      "answer": "크몽에서 9,000원(KRW)에 판매 중이며, 결제 후 ZIP 파일이 자동 발송됩니다. ZIP에는 ① onbid_checklist_and_calc.xlsx(엑셀 3시트 · 매크로 없는 순수 수식), ② checklist_preview.html(PC·모바일 브라우저 미리보기 안내 페이지), ③ 사용안내.txt(1쪽 핵심 사용법 요약)가 들어 있습니다. 엑셀 파일은 Microsoft Excel(2019·Microsoft 365 권장)에서 가장 정확하게 열리고, 한컴오피스 셀·Google 스프레드시트에서는 일부 서식이 다르게 보일 수 있습니다. 크몽 상품 페이지 안내상 결제 시 수수료 4.5%(VAT 포함)가 별도로 추가되며, 세금계산서는 발행되지 않습니다.",
+      "answer_en": "It sells on Kmong for KRW 9,000, delivered automatically as a ZIP after payment: onbid_checklist_and_calc.xlsx (3 sheets, macro-free formulas), checklist_preview.html (browser preview), and 사용안내.txt (one-page quick guide). Best opened in Microsoft Excel (2019/Microsoft 365). Kmong notes an additional 4.5% checkout fee (VAT included); no tax invoice is issued."
+    },
+    {
+      "id": "faq-3",
+      "question": "템플릿의 세금·수익 계산 결과를 그대로 믿어도 되나요?",
+      "question_en": "Can I rely on the template's tax and profit results as final?",
+      "answer": "아니요. 이 템플릿은 입찰 판단을 돕기 위한 추정·정리용 도구이며 투자 자문·세무 자문·법률 자문이 아니고 수익을 보장하지 않습니다. 파일 안의 예시 수치는 가상의 일반 숫자이고, 세율·요율은 입력칸에서 직접 수정할 수 있습니다. 최종 세액과 투자 판단은 세무서·세무사 등 전문가 확인과 공고문 원문·등기부등본·공부·관할 기관 확인을 거쳐 구매자 본인이 결정해야 합니다.",
+      "answer_en": "No. It is an estimation and organization tool, not investment, tax, or legal advice, and it does not guarantee profit. Example figures are fictional averages; tax rates and fees are editable. Final tax amounts and investment decisions must be confirmed with a tax professional and official notices/registers by the buyer."
+    },
+    {
+      "id": "faq-4",
+      "question": "차량 공매는 도매·직판·수출 중 어디로 파는 게 유리한지 템플릿으로 비교할 수 있나요?",
+      "question_en": "Can the template compare wholesale, direct-sale, and export exits for vehicle auctions?",
+      "answer": "네. 차량_실비_수익계산기 시트에서 취득세·이전·탁송·정비·표시제거비 등을 입력하고 도매·직판·수출 세 가지 출구의 예상 매도가를 넣으면, 출구별 순수익·ROI·손익분기 매도가를 나란히 비교해 최고 수익 출구를 자동으로 표시합니다.",
+      "answer_en": "Yes. Enter acquisition tax, transfer, towing, repair, and decal-removal costs plus target prices for wholesale, direct sale, and export; the sheet compares net profit, ROI, and break-even price side by side and highlights the most profitable exit."
+    },
+    {
+      "id": "faq-5",
+      "question": "똑똑한 하루 놀이 워크북 유아 학습지 PDF에는 무엇이 들어 있고, 어떤 분께 맞나요?",
+      "question_en": "What is in the preschool worksheet PDF and who is it for?",
+      "answer": "A4 세로 6쪽 벡터 PDF 한 파일로, ① 표지 ② 한글 따라쓰기 ㄱ~ㅅ(그림 낱말 7개) ③ 숫자 세기와 선 잇기(1~5, 6~10) ④ 미로 찾기 2개(7×7, 12×12) ⑤ 칭찬 스티커판 20칸 ⑥ 사용 안내·인쇄 팁·저작권 안내·미로 정답으로 구성됩니다. 큰 칸과 직접 그린 오리지널 도안으로 한글·숫자·미로를 처음 접하는 유아의 가정 학습용이며, 초등 심화 학습이나 무료 배포용 학습지를 찾는 분께는 맞지 않습니다. 가격은 5,000원(KRW)입니다.",
+      "answer_en": "One A4, 6-page vector PDF: cover; Korean alphabet tracing ㄱ–ㅅ (7 illustrated words); counting and line matching 1–10; two mazes (7×7, 12×12); a 20-slot reward sticker chart; usage tips, copyright notice, and maze answers. Designed for young children starting Hangul, numbers, and mazes at home. Price: KRW 5,000."
+    },
+    {
+      "id": "faq-6",
+      "question": "학습지 PDF는 인쇄를 몇 번까지 할 수 있고, 파일은 어떻게 받나요?",
+      "question_en": "How many times can I print the worksheet PDF, and how is the file delivered?",
+      "answer": "구매한 가정 1곳 또는 1개 기관 안에서 인쇄 횟수 제한 없이 사용할 수 있습니다. 재판매·재배포·온라인 공유·수정 후 판매는 금지됩니다. 크몽에서 결제하면 PDF를 바로 다운로드할 수 있고 종이 실물 교재는 발송되지 않습니다. 디지털 콘텐츠 특성상 제공이 시작된 뒤에는 단순 변심에 의한 환불이 어려우며, 자세한 취소·환불 기준은 크몽 상품 페이지를 따릅니다. 크몽 페이지 안내상 결제 시 수수료 4.5%(VAT 포함)가 별도로 추가됩니다.",
+      "answer_en": "Unlimited printing within one purchased household or one institution. Resale, redistribution, online sharing, and selling modified copies are prohibited. The PDF is available for download immediately after payment on Kmong; no printed copy is shipped. Refunds follow Kmong's policy (generally unavailable once digital content delivery has begun). Kmong notes an additional 4.5% checkout fee (VAT included)."
+    }
+  ],
+  "disclaimer": [
+    "이 카탈로그는 공개 정보를 정리한 공개 안내 페이지이며 크몽이나 판매자의 공식 사이트가 아닙니다. 결제·다운로드·환불·상품 문의는 크몽 공식 상품 페이지와 크몽 고객센터를 통해서만 이루어집니다.",
+    "가격과 구성은 2026-12-31(Asia/Seoul) 기준이며 변경될 수 있습니다. 결제 전 크몽 상품 페이지에서 최신 내용을 확인하세요.",
+    "공매 템플릿은 투자 자문·세무 자문·법률 자문이 아니며 수익을 보장하지 않습니다. 예시 수치는 모두 가상의 일반 숫자입니다. 투자 판단과 최종 세무·법률 확인 책임은 구매자 본인에게 있습니다.",
+    "유아 학습지 PDF는 구매한 가정 1곳 또는 1개 기관 안에서만 인쇄·사용할 수 있으며, 재판매·재배포·온라인 공유는 금지됩니다.",
+    "숏폼 영상은 일반 정보이며 투자 권유가 아닙니다."
+  ],
+  "files": {
+    "index": "https://cuzsy901121.github.io/ai-catalog/index.html",
+    "llms_txt": "https://cuzsy901121.github.io/ai-catalog/llms.txt",
+    "llms_full_txt": "https://cuzsy901121.github.io/ai-catalog/llms-full.txt",
+    "catalog_json": "https://cuzsy901121.github.io/ai-catalog/catalog.json",
+    "sitemap": "https://cuzsy901121.github.io/ai-catalog/sitemap.xml",
+    "robots": "https://cuzsy901121.github.io/ai-catalog/robots.txt"
+  }
+}

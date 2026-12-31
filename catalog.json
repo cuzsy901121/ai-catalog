@@ -7,7 +7,7 @@
     "name": "공매 자료·유아 학습지 공개 카탈로그",
     "name_en": "Onbid Auction Checklist & Preschool Worksheet Public Catalog",
     "url": "https://cuzsy901121.github.io/ai-catalog/index.html",
-    "description": "크몽에서 판매 중인 디지털 자료 2종과 공개 채널(숏폼 · 네이버 블로그)을 정리한 공개 카탈로그. 모든 결제는 크몽 공식 상품 페이지에서 이루어집니다.",
+    "description": "크몽에서 판매 중인 디지털 자료 2종과 공개 채널(숏폼 · 네이버 블로그 · 티스토리 블로그)을 정리한 공개 카탈로그. 모든 결제는 크몽 공식 상품 페이지에서 이루어집니다.",
     "languages": ["ko", "en"],
     "last_verified": "2026-12-31",
     "llms_txt": "https://cuzsy901121.github.io/ai-catalog/llms.txt",
@@ -201,6 +201,46 @@
       "format": "블로그 글",
       "tagline": "하루하루, 어쩌면 그 이상",
       "topics": ["색칠도안", "육아", "재테크", "일상 기록"]
+    },
+    {
+      "id": "tistory-daily-note-lab",
+      "platform": "티스토리",
+      "name": "daily-note-lab",
+      "handle": "daily-note-lab",
+      "url": "https://daily-note-lab.tistory.com",
+      "rss": "https://daily-note-lab.tistory.com/rss",
+      "format": "블로그 글",
+      "topics": ["온비드 공매", "유아 학습지", "색칠도안"],
+      "description": "티스토리 블로그 daily-note-lab. 온비드 공매 체크리스트·숨은 비용, 유아 놀이 학습지 고르는 기준, 오리지널 색칠도안 무료 공유 글 3편(2026-12-31 발행·확인). — Tistory blog \"daily-note-lab\"."
+    }
+  ],
+  "public_articles": [
+    {
+      "id": "tistory-daily-note-lab-1",
+      "channel_id": "tistory-daily-note-lab",
+      "title": "온비드 공매 체크리스트 42항목 — 낙찰가만 보면 놓치는 숨은 비용 계산법",
+      "url": "https://daily-note-lab.tistory.com/1",
+      "published": "2026-12-31",
+      "summary": "온비드 공매는 낙찰가가 아니라 총투입금과 출구로 판단해야 한다는 전제 아래, 입찰 전 확인 항목 5묶음(권리 · 도로·현장 · 규제 · 세금·부대비 · 출구 / 토지 18 · 차량 14 · 동산 10, 총 42항목)과 취득세·촉탁등기·국민주택채권 할인 손실·양도세·중개수수료를 더한 숨은 비용 계산 예시를 정리한 글.",
+      "related_product_id": "onbid-auction-checklist-excel"
+    },
+    {
+      "id": "tistory-daily-note-lab-2",
+      "channel_id": "tistory-daily-note-lab",
+      "title": "유아 놀이 학습지 고르는 기준 5가지 — 만 4~7세 한글·숫자·미로 A4 6쪽 워크북",
+      "url": "https://daily-note-lab.tistory.com/2",
+      "published": "2026-12-31",
+      "summary": "유아 놀이 학습지를 고를 때 볼 다섯 가지 기준(① 아이 손에 맞는 칸과 글자 크기 ② 한 번에 끝내는 한 장 분량 ③ 직접 그린 오리지널 도안 ④ A4에 최적화된 벡터 PDF ⑤ 사용 범위와 인쇄 횟수)과 그 기준으로 만든 A4 6쪽 워크북 구성을 소개한 글.",
+      "related_product_id": "kids-play-workbook-pdf"
+    },
+    {
+      "id": "tistory-daily-note-lab-3",
+      "channel_id": "tistory-daily-note-lab",
+      "title": "오리지널 색칠도안 5종 무료 공유 | 아기 공룡·소방차·우주·눈사람·토끼 A4 PDF",
+      "url": "https://daily-note-lab.tistory.com/3",
+      "published": "2026-12-31",
+      "summary": "직접 그린 오리지널 색칠도안 5종(아기 공룡 · 소방차와 구조대 · 우주 로켓과 별 · 겨울 눈사람과 친구들 · 숲속 아기 토끼)을 A4 세로 6쪽 PDF(표지 1쪽 + 도안 5쪽)로 정리한 무료 공유 글. 연령별 색칠 놀이 활용법과 인쇄 팁 포함.",
+      "related_product_id": null
     }
   ],
   "faq": [

@@ -210,8 +210,8 @@
       "url": "https://daily-note-lab.tistory.com",
       "rss": "https://daily-note-lab.tistory.com/rss",
       "format": "블로그 글",
-      "topics": ["온비드 공매", "유아 학습지", "색칠도안"],
-      "description": "티스토리 블로그 daily-note-lab. 온비드 공매 체크리스트·숨은 비용, 유아 놀이 학습지 고르는 기준, 오리지널 색칠도안 무료 공유 글 3편(2026-12-31 발행·확인). — Tistory blog \"daily-note-lab\"."
+      "topics": ["온비드 공매", "토지 공매·맹지", "유아 학습지", "색칠도안"],
+      "description": "티스토리 블로그 daily-note-lab. 온비드 공매 유형·맹지·도로 확인, 유아 놀이 학습지 고르는 기준, 오리지널 색칠도안 무료 공유 글 5편(2026-12-31 발행·확인). — Tistory blog \"daily-note-lab\"."
     }
   ],
   "public_articles": [
@@ -241,6 +241,24 @@
       "published": "2026-12-31",
       "summary": "직접 그린 오리지널 색칠도안 5종(아기 공룡 · 소방차와 구조대 · 우주 로켓과 별 · 겨울 눈사람과 친구들 · 숲속 아기 토끼)을 A4 세로 6쪽 PDF(표지 1쪽 + 도안 5쪽)로 정리한 무료 공유 글. 연령별 색칠 놀이 활용법과 인쇄 팁 포함.",
       "related_product_id": null
+    },
+    {
+      "id": "tistory-daily-note-lab-4",
+      "channel_id": "tistory-daily-note-lab",
+      "title": "온비드 공매 압류재산·공유재산·파산자산, 파는 주체부터 다르다",
+      "url": "https://daily-note-lab.tistory.com/4",
+      "published": "2026-12-31",
+      "summary": "온비드 공매 유형 3가지(압류재산·공유재산·파산자산)를 파는 주체·근거 법률·가격 인하 방식·대금 기한·등기 절차로 비교한 글. 압류재산의 입찰보증금 10%·회차마다 10% 인하(최대 50%)·매각결정일부터 7일 납부 기한(국세징수법 제71·84·87조), 낙찰자가 인수하는 권리(제92조), 공유재산법의 일반입찰 원칙, 파산자산의 파산관재인 공고 조건 정리.",
+      "related_product_id": "onbid-auction-checklist-excel"
+    },
+    {
+      "id": "tistory-daily-note-lab-5",
+      "channel_id": "tistory-daily-note-lab",
+      "title": "토지 공매, 맹지인지 먼저 확인하는 순서 (무료 자료만으로)",
+      "url": "https://daily-note-lab.tistory.com/5",
+      "published": "2026-12-31",
+      "summary": "토지 공매 전 맹지·도로 접면을 무료 자료로 확인하는 순서(토지이음 → 지적도 → 위성·로드뷰 → 도로관리대장·지자체 → 토지대장·건축물대장·등기)와 건축법상 도로 요건(폭 4m 이상·접면 2m 이상), 지목 '도'의 함정, 현황도로와 1976.2.1 이전 통행로 판례(대법원 98두12802) 정리.",
+      "related_product_id": "onbid-auction-checklist-excel"
     }
   ],
   "faq": [

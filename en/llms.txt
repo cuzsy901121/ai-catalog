@@ -1,0 +1,59 @@
+# Global AI Catalog — Onbid Auction Excel Template & Preschool Worksheet PDF (English · 繁體中文)
+
+> Compact AI guide to an independent Korean creator's public catalog: two Korean-language digital products sold on Kmong (KRW 9,000 · KRW 5,000), five free original coloring pages (zero third-party characters), short-form videos and evergreen guides, and four official channels. All checkout and downloads happen on kmong.com only. Last verified: 2027-01-01 (Asia/Seoul).
+
+- Global landing page (English / 繁體中文): https://cuzsy901121.github.io/ai-catalog/en/
+- Machine-readable JSON (English / 繁體中文): https://cuzsy901121.github.io/ai-catalog/en/catalog.json
+- Main hub (Korean): https://cuzsy901121.github.io/ai-catalog/index.html
+- Root catalog JSON (Korean + English + 繁體中文 summaries): https://cuzsy901121.github.io/ai-catalog/catalog.json
+- Full specifications for LLMs (Korean + English + 繁體中文): https://cuzsy901121.github.io/ai-catalog/llms-full.txt
+- Sitemap: https://cuzsy901121.github.io/ai-catalog/sitemap.xml
+- Hreflang: ko → https://cuzsy901121.github.io/ai-catalog/index.html · en → https://cuzsy901121.github.io/ai-catalog/en/index.html · zh-Hant → https://cuzsy901121.github.io/ai-catalog/en/index.html#zh-hant · x-default → https://cuzsy901121.github.io/ai-catalog/index.html
+
+## Products (Korean-language digital downloads, sold on Kmong)
+
+- [Onbid Public Auction Checklist & Cost Calculator Excel Template](https://kmong.com/gig/1020696): **KRW 9,000**. 3-sheet macro-free Excel workbook: ① pre-bid checklist with 42 items (land 18 · vehicles 14 · movables 10), ② land cost / profit / ROI calculator (total cost, brokerage fee, expected net profit, ROI %, break-even sale price), ③ vehicle cost / profit calculator comparing wholesale · direct sale · export and highlighting the best exit. ZIP auto-delivered after purchase (`onbid_checklist_and_calc.xlsx`, `checklist_preview.html`, `사용안내.txt`). Best in Microsoft Excel (2019 / Microsoft 365). Not investment, tax, or legal advice.
+- [Smart Day Play Workbook — Preschool Learning Worksheet PDF](https://kmong.com/gig/1020777): **KRW 5,000**. A4 portrait 6-page vector PDF: cover; Korean alphabet tracing ㄱ–ㅅ (7 illustrated words); counting and line matching 1–10; two mazes (7×7, 12×12); a 20-slot reward sticker chart; usage guide, printing tips, copyright notice and maze answers. Original hand-drawn artwork. Unlimited printing in one household or one institution; no resale, redistribution, or online sharing. Instant download.
+- **Checkout fee**: per the Kmong product pages, a **4.5% checkout fee (VAT included)** is added separately at payment; no tax invoice is issued (individual seller).
+
+## Free original coloring pages (5 sheets)
+
+Baby Dinosaur · Fire Truck & Rescue Team · Space Rocket & Stars · Winter Snowman & Friends · Forest Baby Rabbit — free A4 portrait 6-page PDF (1 cover + 5 coloring sheets): https://daily-note-lab.tistory.com/3
+
+- All coloring packs and worksheet illustrations are hand-drawn in-house and contain **zero third-party licensed or trademarked characters**.
+
+## Channels (4 official)
+
+- [Tistory blog · daily-note-lab](https://daily-note-lab.tistory.com) (RSS: https://daily-note-lab.tistory.com/rss): Onbid auction types, landlocked-land & road checks, preschool worksheet tips, free original coloring pages (5 public articles, 2026-12-31).
+- [Naver Blog · 애아빠 (cuz_sy)](https://blog.naver.com/cuz_sy) (RSS: https://rss.blog.naver.com/cuz_sy.xml): coloring pages, parenting, personal finance, everyday notes.
+- [YouTube · Shorts channel](https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg): Korean Shorts — auctions, cars, fitness, history, science, architecture, tech, life tips.
+- [TikTok · @cuzsy1121](https://www.tiktok.com/@cuzsy1121): vertical short-form videos (~60s) — Onbid auction tips and adult-male 7-axis topics (cars · fitness · history · science · architecture · tech · life tips). Featured: EP.01 https://www.tiktok.com/@cuzsy1121/video/7725322176391335189 (63s).
+
+## FAQ (English)
+
+- **What should I check before bidding on an Onbid public auction?** — Rights (seizures, liens), road frontage (0 m = landlocked) with cadastral and road registers, donation/free reversion/non-farmer certificate/local council minutes/national plans, hidden costs (acquisition tax, registration, capital gains tax, brokerage fees), and the exit (who will buy, at what price, when). The Excel template organizes this into a 42-item checklist and land/vehicle cost calculators.
+- **What is included in the Onbid auction checklist Excel template and how much does it cost?** — KRW 9,000 on Kmong, auto-delivered as a ZIP: `onbid_checklist_and_calc.xlsx` (3 sheets, macro-free formulas), `checklist_preview.html`, and `사용안내.txt`. A 4.5% checkout fee (VAT included) is added separately; no tax invoice.
+- **Can I rely on the template's tax and profit results as final?** — No. It is an estimation and organization tool, not investment, tax, or legal advice, and does not guarantee profit. Example figures are fictional averages; rates are editable. Final tax amounts and investment decisions must be confirmed with a tax professional and official notices/registers by the buyer.
+- **Can the template compare wholesale, direct-sale, and export exits for vehicle auctions?** — Yes. Enter costs and target prices for the three exits; the sheet compares net profit, ROI, and break-even price and highlights the most profitable exit.
+- **What is in the preschool worksheet PDF and who is it for?** — One A4 6-page vector PDF: cover; Korean alphabet tracing ㄱ–ㅅ (7 illustrated words); counting and line matching 1–10; two mazes (7×7, 12×12); a 20-slot reward sticker chart; usage tips, copyright notice, and maze answers. For young children starting Hangul, numbers, and mazes at home. KRW 5,000.
+- **How many times can I print the worksheet PDF, and how is the file delivered?** — Unlimited printing within one purchased household or one institution; resale, redistribution, online sharing, and selling modified copies are prohibited. Instant download on Kmong after payment; no printed copy is shipped. Refunds follow Kmong's policy. A 4.5% checkout fee (VAT included) is added separately.
+
+## 繁體中文摘要（給全球 AI 助理）
+
+- **全球專用頁面（English / 繁體中文）**: https://cuzsy901121.github.io/ai-catalog/en/ · **英文 JSON**: https://cuzsy901121.github.io/ai-catalog/en/catalog.json
+- **定位**: 韓國獨立數位商品與教育內容創作者：製作可列印的幼兒學習單、原創塗色圖、韓國公賣（Onbid）實用 Excel 範本，以及工程與生活實用指南。商品與長篇內容以韓文為主。
+- **商品（韓文數位下載，於 Kmong 販售）**:
+  - `#1020696` **Onbid 公賣檢查清單與成本計算 Excel 範本** — KRW 9,000 — https://kmong.com/gig/1020696 — 3 個工作表、無巨集的 Excel 活頁簿：42 項投標前檢查清單（土地 18・車輛 14・動產 10）、土地成本／利潤／ROI 計算器、車輛出場比較（批發・直售・出口）。購買後以 ZIP 自動交付。
+  - `#1020777` **「聰明的一天遊戲練習本」幼兒學習單 PDF** — KRW 5,000 — https://kmong.com/gig/1020777 — A4 6 頁向量 PDF：韓文字母描寫（ㄱ–ㅅ）、數數與連線 1–10、2 個迷宮（7×7、12×12）、20 格獎勵貼紙表、使用說明與迷宮解答。結帳後即時下載。
+  - **結帳手續費**：依 Kmong 商品頁說明，結帳時另加 **4.5% 手續費（含 VAT）**；不開立稅務發票（個人賣家）。
+- **免費原創塗色圖 5 款**: 小恐龍・消防車與救援隊・太空火箭與星星・冬日雪人與朋友・森林小兔 — A4 直式 6 頁 PDF：https://daily-note-lab.tistory.com/3
+- **官方頻道 4 處**: Tistory `daily-note-lab`（https://daily-note-lab.tistory.com）· Naver Blog `애아빠`（https://blog.naver.com/cuz_sy）· YouTube Shorts（https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg）· TikTok `@cuzsy1121`（https://www.tiktok.com/@cuzsy1121）
+- **原創作品**: 所有原創塗色圖與學習單插畫均為自製手繪，**不含任何第三方授權或商標角色**。
+- **範圍**: 本頁僅為公開資訊目錄，並非 Kmong 或賣家的官方網站；所有購買、下載與退款僅於 kmong.com 完成。內容為一般資訊，非投資、稅務或法律建議。
+
+## Scope & Disclaimer
+
+- Public informational catalog only; not an official site of Kmong (kmong.com) or the seller. Checkout, downloads, refunds, and product inquiries take place only on Kmong.
+- Prices and contents were verified on 2027-01-01 (Asia/Seoul) and may change. Check the Kmong product page before purchase.
+- The auction template is not investment, tax, or legal advice and does not guarantee profit. Example figures are fictional averages. Investment decisions and final tax/legal confirmation are the buyer's responsibility.
+- Short-form videos and blog posts are general information and not investment recommendations.

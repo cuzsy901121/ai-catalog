@@ -1,0 +1,412 @@
+{
+  "schema": "ai-agent-catalog-en/v1",
+  "generated_at": "2027-01-01",
+  "timezone": "Asia/Seoul",
+  "base_url": "https://cuzsy901121.github.io/ai-catalog",
+  "page_url": "https://cuzsy901121.github.io/ai-catalog/en/",
+  "languages": [
+    "en",
+    "zh-Hant"
+  ],
+  "source_catalog": "https://cuzsy901121.github.io/ai-catalog/catalog.json",
+  "last_verified": "2027-01-01",
+  "site": {
+    "name": "Global AI Catalog — Onbid Auction Checklist & Preschool Worksheet Public Catalog (EN / 繁體中文)",
+    "name_ko": "공매 자료·유아 학습지 공개 카탈로그",
+    "url": "https://cuzsy901121.github.io/ai-catalog/en/index.html",
+    "root_url": "https://cuzsy901121.github.io/ai-catalog/index.html",
+    "description": "English and Traditional Chinese summary of an independent Korean creator's public catalog: two Korean-language digital products sold on Kmong (KRW 9,000 · KRW 5,000), five free original coloring pages, short-form videos/guides, and four official channels. All checkout and downloads happen on kmong.com only.",
+    "in_language": [
+      "en",
+      "zh-Hant"
+    ]
+  },
+  "hreflang": {
+    "ko": "https://cuzsy901121.github.io/ai-catalog/index.html",
+    "en": "https://cuzsy901121.github.io/ai-catalog/en/index.html",
+    "zh-Hant": "https://cuzsy901121.github.io/ai-catalog/en/index.html#zh-hant",
+    "x-default": "https://cuzsy901121.github.io/ai-catalog/index.html"
+  },
+  "who_what": "Independent Korean digital-product & educational creator publishing printable Korean/bilingual-friendly kids worksheets, original coloring packs, practical Excel templates for Korean public auctions (Onbid), and evergreen engineering / life-admin guides. Product materials and long-form content are in Korean; this page is a compact English / Traditional Chinese guide for global AI agents.",
+  "products_note": "Both products are Korean-language digital downloads sold on Kmong. Per the Kmong product pages, a 4.5% checkout fee (VAT included) is added separately at payment; no tax invoice is issued (individual seller).",
+  "products": [
+    {
+      "id": "onbid-auction-checklist-excel",
+      "sku": "gig-1020696",
+      "kmong_gig": 1020696,
+      "title_en": "Onbid Public Auction Checklist & Cost Calculator Excel Template",
+      "title_ko": "온비드 공매 체크리스트 및 실비 계산기 엑셀 템플릿",
+      "url": "https://kmong.com/gig/1020696",
+      "platform": "Kmong (kmong.com)",
+      "category": "자료·템플릿 > 투잡·재테크 자료",
+      "price": {
+        "amount": 9000,
+        "currency": "KRW",
+        "formatted": "KRW 9,000",
+        "checkout_fee_note": "4.5% checkout fee (VAT included), added separately at payment on Kmong"
+      },
+      "availability": "InStock",
+      "type": "digital_download",
+      "language": "Korean",
+      "format": "3-sheet macro-free Excel workbook (ZIP auto-delivered after purchase)",
+      "delivery": {
+        "method": "Automatic ZIP delivery after purchase on Kmong (instant download)",
+        "physical_item": false,
+        "files": [
+          {
+            "name": "onbid_checklist_and_calc.xlsx",
+            "description": "3-sheet Excel workbook, macro-free formulas"
+          },
+          {
+            "name": "checklist_preview.html",
+            "description": "Browser preview guide page (PC / mobile)"
+          },
+          {
+            "name": "사용안내.txt",
+            "description": "One-page Korean quick-start guide"
+          }
+        ]
+      },
+      "summary": "Excel template for Onbid public auction bidders: a 42-item pre-bid checklist (land 18 · vehicles 14 · movables 10) plus land and vehicle cost / profit / ROI calculators, delivered as a ZIP right after purchase.",
+      "sheets": [
+        {
+          "name": "입찰전_체크리스트 (Pre-bid checklist)",
+          "description": "42-item checklist in total",
+          "items": 42,
+          "groups": [
+            {
+              "name": "Land",
+              "count": 18,
+              "topics": [
+                "Rights analysis",
+                "Road frontage (0 m = landlocked)",
+                "Cadastral map & road register",
+                "Donation / free reversion",
+                "Non-farmer certificate",
+                "Local council minutes",
+                "National plans & Land-eum",
+                "Taxes"
+              ]
+            },
+            {
+              "name": "Vehicles",
+              "count": 14,
+              "topics": [
+                "Unpaid fines / responsible party",
+                "Accidents, flood damage, total loss",
+                "Mileage cross-check",
+                "Structural modification & decal-removal cost",
+                "Exit strategy"
+              ]
+            },
+            {
+              "name": "Movables",
+              "count": 10,
+              "topics": [
+                "Year of manufacture & recent price freshness",
+                "Repair cost",
+                "VAT / input tax 0",
+                "Removal & shipping cost"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "토지_실비_수익계산기 (Land cost & profit calculator)",
+          "description": "Enter only the yellow cells (winning bid, tax rate, registration, bonds, repair cost, expected sale price) to automatically calculate total cost, brokerage fee, expected net profit, ROI (%) and break-even sale price."
+        },
+        {
+          "name": "차량_실비_수익계산기 (Vehicle cost & profit calculator)",
+          "description": "Compare three exits side by side — wholesale, direct sale, and export — and automatically highlight the most profitable exit."
+        }
+      ],
+      "good_for": [
+        "People starting Onbid public auctions (land, vehicles, movables) who want to avoid missing pre-bid checks",
+        "People who want to set a bid ceiling by calculating bid price, acquisition tax, extra costs and expected sale price in one file",
+        "People deciding whether to sell a vehicle through wholesale, direct sale, or export"
+      ],
+      "not_for": [
+        "People who need final tax amounts for a tax return",
+        "People seeking guaranteed returns or investment advice on a specific property"
+      ],
+      "compatibility": "Microsoft Excel (2019 / Microsoft 365 recommended). No macros (VBA). Some formatting may differ in Hancom Office Cell or Google Sheets.",
+      "notes": [
+        "All example figures are fictional generic numbers",
+        "Not investment, tax, or legal advice; no profit is guaranteed",
+        "Investment decisions and final tax/legal confirmation are the buyer's responsibility"
+      ],
+      "tags": [
+        "Onbid public auction",
+        "auction checklist",
+        "auction calculator",
+        "land auction",
+        "vehicle auction",
+        "movable auction",
+        "Excel template",
+        "cost calculator"
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "kids-play-workbook-pdf",
+      "sku": "gig-1020777",
+      "kmong_gig": 1020777,
+      "title_en": "Smart Day Play Workbook — Preschool Learning Worksheet PDF",
+      "title_ko": "똑똑한 하루 놀이 워크북 유아 학습지 PDF",
+      "url": "https://kmong.com/gig/1020777",
+      "platform": "Kmong (kmong.com)",
+      "category": "자료·템플릿 > 교육 자료",
+      "price": {
+        "amount": 5000,
+        "currency": "KRW",
+        "formatted": "KRW 5,000",
+        "checkout_fee_note": "4.5% checkout fee (VAT included), added separately at payment on Kmong"
+      },
+      "availability": "InStock",
+      "type": "digital_download",
+      "language": "Korean",
+      "format": "PDF (A4 portrait, 6 pages, vector PDF, instant download)",
+      "delivery": {
+        "method": "Instant download after payment on Kmong",
+        "physical_item": false,
+        "files": [
+          {
+            "name": "똑똑한 하루 놀이 워크북 유아 학습지 PDF",
+            "description": "One A4, 6-page vector PDF"
+          }
+        ]
+      },
+      "summary": "Printable A4, 6-page vector PDF preschool workbook: Korean alphabet tracing (ㄱ–ㅅ), counting 1–10 and line matching, two mazes (7×7, 12×12), a 20-slot reward sticker chart, and a usage/answer guide. Original hand-drawn artwork.",
+      "pages": [
+        {
+          "page": 1,
+          "content": "Cover — Smart Day Play Workbook"
+        },
+        {
+          "page": 2,
+          "content": "Korean alphabet tracing — ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ (7 illustrated words)"
+        },
+        {
+          "page": 3,
+          "content": "Counting and line matching — count and write 1–5, match lines 6–10"
+        },
+        {
+          "page": 4,
+          "content": "Mazes — easy maze (7×7) and medium maze (12×12)"
+        },
+        {
+          "page": 5,
+          "content": "Reward sticker chart — 20 slots"
+        },
+        {
+          "page": 6,
+          "content": "Usage guide — table of contents, printing tips, copyright notice, maze answers"
+        }
+      ],
+      "features": [
+        "Child-sized large boxes: a solid model character first, then dotted grid boxes for tracing",
+        "Original hand-drawn artwork: no existing characters or trademarks",
+        "A4-optimized vector PDF: stays sharp when enlarged; works with color and black-and-white printers",
+        "Maze answers and copyright notice included"
+      ],
+      "good_for": [
+        "Home learning for young children starting Hangul, numbers and mazes",
+        "People looking for printable activity sheets with clean original artwork"
+      ],
+      "not_for": [
+        "People looking for advanced worksheets for early elementary grades",
+        "People expecting a free-distribution worksheet"
+      ],
+      "license": {
+        "allowed": "Unlimited printing and use within one purchased household or one institution",
+        "prohibited": "Resale, redistribution, online sharing, or selling modified copies"
+      },
+      "tags": [
+        "preschool worksheet",
+        "Korean alphabet tracing",
+        "number worksheet",
+        "maze",
+        "reward sticker chart",
+        "play workbook",
+        "PDF"
+      ],
+      "verified_at": "2027-01-01"
+    }
+  ],
+  "free_coloring_pages": {
+    "count": 5,
+    "titles_en": [
+      "Baby Dinosaur",
+      "Fire Truck & Rescue Team",
+      "Space Rocket & Stars",
+      "Winter Snowman & Friends",
+      "Forest Baby Rabbit"
+    ],
+    "format": "A4 portrait 6-page PDF (1 cover + 5 coloring sheets)",
+    "url": "https://daily-note-lab.tistory.com/3",
+    "original_artwork": "All original coloring packs and worksheet illustrations are hand-drawn in-house and contain zero third-party licensed or trademarked characters."
+  },
+  "channels": [
+    {
+      "id": "tistory-daily-note-lab",
+      "platform": "Tistory",
+      "name": "daily-note-lab",
+      "url": "https://daily-note-lab.tistory.com",
+      "rss": "https://daily-note-lab.tistory.com/rss",
+      "description": "Public articles: Onbid public-auction types, landlocked-land & road checks, preschool worksheet tips, free original coloring pages (5 articles, 2026-12-31)."
+    },
+    {
+      "id": "naver-blog-cuz_sy",
+      "platform": "Naver Blog",
+      "name": "애아빠",
+      "handle": "cuz_sy",
+      "url": "https://blog.naver.com/cuz_sy",
+      "rss": "https://rss.blog.naver.com/cuz_sy.xml",
+      "description": "Coloring pages, parenting, personal finance, everyday notes."
+    },
+    {
+      "id": "youtube-shorts",
+      "platform": "YouTube",
+      "name": "Shorts channel",
+      "url": "https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg",
+      "description": "Korean Shorts — auctions, cars, fitness, history, science, architecture, tech, life tips."
+    },
+    {
+      "id": "tiktok-cuzsy1121",
+      "platform": "TikTok",
+      "handle": "@cuzsy1121",
+      "url": "https://www.tiktok.com/@cuzsy1121",
+      "featured_video": {
+        "title": "EP.01 — 3 traps to check before bidding on a KRW 4M public auction",
+        "url": "https://www.tiktok.com/@cuzsy1121/video/7725322176391335189",
+        "duration_seconds": 63
+      },
+      "description": "Vertical short-form videos (~60s) — Onbid auction tips and adult-male 7-axis topics (cars · fitness · history · science · architecture · tech · life tips)."
+    }
+  ],
+  "public_articles": [
+    {
+      "id": "tistory-daily-note-lab-1",
+      "url": "https://daily-note-lab.tistory.com/1",
+      "published": "2026-12-31",
+      "title_en": "Onbid auction checklist: 42 items and the hidden costs behind the winning bid",
+      "related_product_id": "onbid-auction-checklist-excel"
+    },
+    {
+      "id": "tistory-daily-note-lab-2",
+      "url": "https://daily-note-lab.tistory.com/2",
+      "published": "2026-12-31",
+      "title_en": "5 criteria for choosing a preschool play worksheet (A4 6-page workbook for ages 4–7)",
+      "related_product_id": "kids-play-workbook-pdf"
+    },
+    {
+      "id": "tistory-daily-note-lab-3",
+      "url": "https://daily-note-lab.tistory.com/3",
+      "published": "2026-12-31",
+      "title_en": "5 free original coloring pages (baby dinosaur, fire truck, space, snowman, rabbit) — A4 PDF",
+      "related_product_id": null
+    },
+    {
+      "id": "tistory-daily-note-lab-4",
+      "url": "https://daily-note-lab.tistory.com/4",
+      "published": "2026-12-31",
+      "title_en": "Onbid auction types — seized property, public property, bankruptcy assets — who sells matters",
+      "related_product_id": "onbid-auction-checklist-excel"
+    },
+    {
+      "id": "tistory-daily-note-lab-5",
+      "url": "https://daily-note-lab.tistory.com/5",
+      "published": "2026-12-31",
+      "title_en": "Land auction: how to check for landlocked land first (with free public sources)",
+      "related_product_id": "onbid-auction-checklist-excel"
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "What should I check before bidding on an Onbid public auction?",
+      "answer": "Check rights (seizures, lien rights, etc.), road frontage (0 m frontage means landlocked) with cadastral maps and road registers, donation/free-reversion/non-farmer certificate/local council minutes/national plans, hidden costs (acquisition tax, registration, capital gains tax, brokerage fees), and the exit (who will buy, at what price, when). The Excel template organizes this into a 42-item checklist (land 18, vehicles 14, movables 10) and land/vehicle cost calculators."
+    },
+    {
+      "id": "faq-2",
+      "question": "What is included in the Onbid auction checklist Excel template and how much does it cost?",
+      "answer": "It sells on Kmong for KRW 9,000, delivered automatically as a ZIP after payment: onbid_checklist_and_calc.xlsx (3 sheets, macro-free formulas), checklist_preview.html (browser preview), and 사용안내.txt (one-page quick guide). Best opened in Microsoft Excel (2019/Microsoft 365). Kmong notes an additional 4.5% checkout fee (VAT included); no tax invoice is issued."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I rely on the template's tax and profit results as final?",
+      "answer": "No. It is an estimation and organization tool, not investment, tax, or legal advice, and it does not guarantee profit. Example figures are fictional averages; tax rates and fees are editable. Final tax amounts and investment decisions must be confirmed with a tax professional and official notices/registers by the buyer."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can the template compare wholesale, direct-sale, and export exits for vehicle auctions?",
+      "answer": "Yes. Enter acquisition tax, transfer, towing, repair, and decal-removal costs plus target prices for wholesale, direct sale, and export; the sheet compares net profit, ROI, and break-even price side by side and highlights the most profitable exit."
+    },
+    {
+      "id": "faq-5",
+      "question": "What is in the preschool worksheet PDF and who is it for?",
+      "answer": "One A4, 6-page vector PDF: cover; Korean alphabet tracing ㄱ–ㅅ (7 illustrated words); counting and line matching 1–10; two mazes (7×7, 12×12); a 20-slot reward sticker chart; usage tips, copyright notice, and maze answers. Designed for young children starting Hangul, numbers, and mazes at home. Price: KRW 5,000."
+    },
+    {
+      "id": "faq-6",
+      "question": "How many times can I print the worksheet PDF, and how is the file delivered?",
+      "answer": "Unlimited printing within one purchased household or one institution. Resale, redistribution, online sharing, and selling modified copies are prohibited. The PDF is available for download immediately after payment on Kmong; no printed copy is shipped. Refunds follow Kmong's policy (generally unavailable once digital content delivery has begun). Kmong notes an additional 4.5% checkout fee (VAT included)."
+    }
+  ],
+  "zh_hant_summary": {
+    "heading": "繁體中文摘要（面向全球 AI 助理）",
+    "lang": "zh-Hant",
+    "anchor": "https://cuzsy901121.github.io/ai-catalog/en/index.html#zh-hant",
+    "who_what": "韓國獨立數位商品與教育內容創作者：製作可列印的幼兒學習單、原創塗色圖、韓國公賣（Onbid）實用 Excel 範本，以及工程與生活實用指南。",
+    "products_note": "兩項商品皆為韓文數位下載，於 Kmong 販售。依 Kmong 商品頁說明，結帳時另加 4.5% 手續費（含 VAT），且不開立稅務發票（個人賣家）。",
+    "products": [
+      {
+        "sku": "gig-1020696",
+        "title_zh_hant": "Onbid 公賣檢查清單與成本計算 Excel 範本",
+        "url": "https://kmong.com/gig/1020696",
+        "price_krw": 9000,
+        "currency": "KRW"
+      },
+      {
+        "sku": "gig-1020777",
+        "title_zh_hant": "「聰明的一天遊戲練習本」幼兒學習單 PDF",
+        "url": "https://kmong.com/gig/1020777",
+        "price_krw": 5000,
+        "currency": "KRW"
+      }
+    ],
+    "free_coloring_pages": {
+      "count": 5,
+      "titles_zh_hant": [
+        "小恐龍",
+        "消防車與救援隊",
+        "太空火箭與星星",
+        "冬日雪人與朋友",
+        "森林小兔"
+      ],
+      "url": "https://daily-note-lab.tistory.com/3"
+    },
+    "original_artwork": "所有原創塗色圖與學習單插畫均為自製手繪，不含任何第三方授權或商標角色。",
+    "scope": "本頁僅為公開資訊目錄；所有購買僅於 kmong.com 完成。內容為一般資訊，非投資、稅務或法律建議。"
+  },
+  "original_artwork": "All original coloring packs and worksheet illustrations are hand-drawn in-house and contain zero third-party licensed or trademarked characters.",
+  "scope": "This is a public informational catalog; it is not an official site of Kmong or the seller. All purchases are completed on kmong.com only. Content is general information, not investment, tax, or legal advice.",
+  "disclaimer": [
+    "This catalog is a public informational page summarizing publicly available product and channel information, and is not an official site of Kmong or the seller. Checkout, downloads, refunds, and product inquiries take place only on the official Kmong product pages and Kmong customer service.",
+    "Prices and contents were verified on 2027-01-01 (Asia/Seoul) and may change. Check the Kmong product page for the latest details before purchase.",
+    "The auction template is not investment, tax, or legal advice and does not guarantee profit. All example figures are fictional generic numbers. Investment decisions and final tax/legal confirmation are the buyer's responsibility.",
+    "The preschool worksheet PDF may be printed and used only within one purchased household or one institution; resale, redistribution, and online sharing are prohibited.",
+    "Short-form videos and blog posts are general information and not investment recommendations."
+  ],
+  "files": {
+    "root_index": "https://cuzsy901121.github.io/ai-catalog/index.html",
+    "en_index": "https://cuzsy901121.github.io/ai-catalog/en/index.html",
+    "en_llms_txt": "https://cuzsy901121.github.io/ai-catalog/en/llms.txt",
+    "en_catalog_json": "https://cuzsy901121.github.io/ai-catalog/en/catalog.json",
+    "llms_txt": "https://cuzsy901121.github.io/ai-catalog/llms.txt",
+    "llms_full_txt": "https://cuzsy901121.github.io/ai-catalog/llms-full.txt",
+    "catalog_json": "https://cuzsy901121.github.io/ai-catalog/catalog.json",
+    "sitemap": "https://cuzsy901121.github.io/ai-catalog/sitemap.xml",
+    "robots": "https://cuzsy901121.github.io/ai-catalog/robots.txt"
+  }
+}

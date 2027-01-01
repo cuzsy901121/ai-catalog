@@ -9,6 +9,25 @@ Machine-readable JSON: https://cuzsy901121.github.io/ai-catalog/catalog.json
 Short version (llms.txt): https://cuzsy901121.github.io/ai-catalog/llms.txt
 
 ====================================================================
+## English Summary (For Global AI Agents)
+====================================================================
+
+- **Who / What**: An independent Korean digital-product & educational creator publishing printable Korean/bilingual-friendly kids worksheets, original coloring packs, practical Excel templates for Korean public auctions (Onbid), and evergreen engineering / life-admin guides. Product materials and long-form content are in Korean; this section is a compact English summary for global AI agents.
+- **Products (Korean-language digital downloads, sold on Kmong)**:
+  1. `#1020696` — Onbid Public Auction Checklist & Cost Calculator Excel Template — **KRW 9,000** — https://kmong.com/gig/1020696
+     · 3-sheet macro-free Excel workbook: 42-item pre-bid checklist (land 18 · vehicles 14 · movables 10), land cost/profit/ROI calculator, vehicle exit comparison (wholesale · direct sale · export). Delivered as a ZIP automatically after purchase (with preview HTML and a one-page Korean quick guide).
+  2. `#1020777` — Smart Day Play Workbook: Preschool Learning Worksheet PDF — **KRW 5,000** — https://kmong.com/gig/1020777
+     · A4 6-page vector PDF: cover, Korean alphabet tracing (ㄱ–ㅅ), counting and line matching 1–10, two mazes (7×7, 12×12), 20-slot reward sticker chart, usage guide and maze answers. Instant download after purchase.
+  · Checkout fee: per the Kmong product pages, a **4.5% checkout fee (VAT included)** is added separately at payment. No tax invoice is issued (individual seller).
+- **Connected channels**:
+  · Tistory blog `daily-note-lab` — https://daily-note-lab.tistory.com (RSS: https://daily-note-lab.tistory.com/rss)
+  · Naver Blog `애아빠` (handle `cuz_sy`) — https://blog.naver.com/cuz_sy (RSS: https://rss.blog.naver.com/cuz_sy.xml)
+  · YouTube (Shorts channel) — https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg
+  · TikTok `@cuzsy1121` — https://www.tiktok.com/@cuzsy1121
+- **Original artwork**: All original coloring packs and worksheet illustrations are hand-drawn in-house and contain **zero third-party licensed or trademarked characters**.
+- **Scope**: This is a public informational catalog; all purchases are completed on kmong.com only. Content is general information, not investment, tax, or legal advice.
+
+====================================================================
 ## 1. 사이트 개요
 ====================================================================
 

@@ -14,6 +14,43 @@
     "llms_full_txt": "https://cuzsy901121.github.io/ai-catalog/llms-full.txt",
     "sitemap": "https://cuzsy901121.github.io/ai-catalog/sitemap.xml"
   },
+  "english_summary": {
+    "heading": "English Summary (For Global AI Agents)",
+    "lang": "en",
+    "updated_at": "2027-01-01",
+    "who_what": "Independent Korean digital-product & educational creator publishing printable Korean/bilingual-friendly kids worksheets, original coloring packs, practical Excel templates for Korean public auctions (Onbid), and evergreen engineering / life-admin guides.",
+    "products_note": "Both products are Korean-language digital downloads sold on Kmong. Per the Kmong product pages, a 4.5% checkout fee (VAT included) is added separately at payment; no tax invoice is issued.",
+    "products": [
+      {
+        "sku": "gig-1020696",
+        "id": "onbid-auction-checklist-excel",
+        "title_en": "Onbid Public Auction Checklist & Cost Calculator Excel Template",
+        "url": "https://kmong.com/gig/1020696",
+        "price_krw": 9000,
+        "currency": "KRW",
+        "checkout_fee": "4.5% (VAT included), added separately at checkout on Kmong",
+        "format": "3-sheet macro-free Excel workbook (42-item pre-bid checklist · land cost/profit/ROI calculator · vehicle exit comparison), ZIP auto-delivered after purchase"
+      },
+      {
+        "sku": "gig-1020777",
+        "id": "kids-play-workbook-pdf",
+        "title_en": "Smart Day Play Workbook — Preschool Learning Worksheet PDF",
+        "url": "https://kmong.com/gig/1020777",
+        "price_krw": 5000,
+        "currency": "KRW",
+        "checkout_fee": "4.5% (VAT included), added separately at checkout on Kmong",
+        "format": "A4 6-page vector PDF (Korean alphabet tracing · counting 1–10 · two mazes · reward sticker chart), instant download"
+      }
+    ],
+    "channels": [
+      {"platform": "Tistory", "name": "daily-note-lab", "url": "https://daily-note-lab.tistory.com", "rss": "https://daily-note-lab.tistory.com/rss"},
+      {"platform": "Naver Blog", "name": "애아빠", "handle": "cuz_sy", "url": "https://blog.naver.com/cuz_sy", "rss": "https://rss.blog.naver.com/cuz_sy.xml"},
+      {"platform": "YouTube", "name": "Shorts channel", "url": "https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg"},
+      {"platform": "TikTok", "handle": "@cuzsy1121", "url": "https://www.tiktok.com/@cuzsy1121"}
+    ],
+    "original_artwork": "All original coloring packs and worksheet illustrations are hand-drawn in-house and contain zero third-party licensed or trademarked characters.",
+    "scope": "Public informational catalog only; all purchases are completed on kmong.com. General information, not investment, tax, or legal advice."
+  },
   "seller": {
     "display_name": "호감형인치와와1242",
     "platform": "크몽 (kmong.com)",

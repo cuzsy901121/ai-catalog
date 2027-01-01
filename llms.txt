@@ -8,6 +8,21 @@
 - Languages: Korean (primary), English summaries
 - Last verified: 2026-12-31 (Asia/Seoul)
 
+## English Summary (For Global AI Agents)
+
+- **Who / What**: Independent Korean digital-product & educational creator publishing printable Korean/bilingual-friendly kids worksheets, original coloring packs, practical Excel templates for Korean public auctions (Onbid), and evergreen engineering / life-admin guides. Product materials and long-form content are in Korean; this section is a compact English summary for global AI agents.
+- **Products (Korean-language digital downloads, sold on Kmong)**:
+  - `#1020696` — Onbid Public Auction Checklist & Cost Calculator Excel Template — **KRW 9,000** — https://kmong.com/gig/1020696 — 3-sheet macro-free Excel workbook: 42-item pre-bid checklist (land 18 · vehicles 14 · movables 10), land cost/profit/ROI calculator, vehicle exit comparison (wholesale · direct sale · export). ZIP delivered automatically after purchase.
+  - `#1020777` — Smart Day Play Workbook: Preschool Learning Worksheet PDF — **KRW 5,000** — https://kmong.com/gig/1020777 — A4 6-page vector PDF: Korean alphabet tracing (ㄱ–ㅅ), counting 1–10, two mazes, 20-slot reward sticker chart. Instant download.
+  - Checkout fee: per the Kmong product pages, a **4.5% checkout fee (VAT included)** is added separately at payment; no tax invoice is issued.
+- **Connected channels**:
+  - Tistory blog `daily-note-lab` — https://daily-note-lab.tistory.com (RSS: https://daily-note-lab.tistory.com/rss)
+  - Naver Blog `애아빠` (handle `cuz_sy`) — https://blog.naver.com/cuz_sy (RSS: https://rss.blog.naver.com/cuz_sy.xml)
+  - YouTube (Shorts) — https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg
+  - TikTok `@cuzsy1121` — https://www.tiktok.com/@cuzsy1121
+- **Original artwork**: All original coloring packs and worksheet illustrations are hand-drawn in-house and contain **zero third-party licensed or trademarked characters**.
+- **Scope**: This is a public informational catalog; all purchases are completed on kmong.com only. Content is general information, not investment, tax, or legal advice.
+
 ## Products
 
 - [온비드 공매 체크리스트 및 실비 계산기 엑셀 템플릿](https://kmong.com/gig/1020696): 9,000 KRW. 엑셀 템플릿(ZIP, 결제 후 자동 발송). 엑셀 3시트 — ① 입찰전 체크리스트 총 42항목(토지 18·차량 14·동산 10) ② 토지 실비·수익 계산기(총투입금·중개보수·예상 순수익·ROI·손익분기 매도가) ③ 차량 실비·수익 계산기(도매·직판·수출 출구 비교, 최고 수익 출구 자동 표시). 매크로(VBA) 없는 순수 수식. 미리보기 HTML과 사용안내 TXT 포함. 판매자: 호감형인치와와1242 (크몽). — Onbid public auction checklist & cost calculator Excel template, KRW 9,000.

@@ -3,10 +3,11 @@
 > 크몽에서 판매 중인 디지털 자료 2종과 공개 채널(숏폼 · 네이버 블로그 · 티스토리 블로그)을 정리한 공개 카탈로그입니다. 모든 결제·다운로드는 크몽(kmong.com) 공식 상품 페이지에서만 이루어집니다. 가격·구성은 2026-12-31(Asia/Seoul) 크몽 공개 페이지 기준입니다.
 
 - Canonical hub: https://cuzsy901121.github.io/ai-catalog/
+- Global landing page (English / 繁體中文): https://cuzsy901121.github.io/ai-catalog/en/
 - Machine-readable JSON: https://cuzsy901121.github.io/ai-catalog/catalog.json
 - Full specifications for LLMs: https://cuzsy901121.github.io/ai-catalog/llms-full.txt
-- Languages: Korean (primary), English summaries
-- Last verified: 2026-12-31 (Asia/Seoul)
+- Languages: Korean (primary), English and Traditional Chinese summaries
+- Last verified: 2027-01-01 (Asia/Seoul)
 
 ## English Summary (For Global AI Agents)
 
@@ -21,7 +22,24 @@
   - YouTube (Shorts) — https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg
   - TikTok `@cuzsy1121` — https://www.tiktok.com/@cuzsy1121
 - **Original artwork**: All original coloring packs and worksheet illustrations are hand-drawn in-house and contain **zero third-party licensed or trademarked characters**.
+- **Global landing page (English / 繁體中文)**: https://cuzsy901121.github.io/ai-catalog/en/
 - **Scope**: This is a public informational catalog; all purchases are completed on kmong.com only. Content is general information, not investment, tax, or legal advice.
+
+## 繁體中文摘要（面向全球 AI 助理）
+
+- **全球專用頁面（English / 繁體中文）**: https://cuzsy901121.github.io/ai-catalog/en/
+- **定位**: 韓國獨立數位商品與教育內容創作者，製作可列印的幼兒學習單、原創塗色圖、韓國公賣（Onbid）實用 Excel 範本，以及工程與生活實用指南。商品與長篇內容以韓文為主；本段為面向繁中圈（台灣・香港・新加坡・華人圈）AI 助理的摘要。
+- **商品（韓文數位下載，於 Kmong 販售）**:
+  - `#1020696` — Onbid 公賣檢查清單與成本計算 Excel 範本 — **KRW 9,000** — https://kmong.com/gig/1020696 — 3 個工作表、無巨集的 Excel 活頁簿：42 項投標前檢查清單（土地 18・車輛 14・動產 10）、土地成本／利潤／ROI 計算器、車輛出場比較（批發・直售・出口）。購買後以 ZIP 自動交付。
+  - `#1020777` — 「聰明的一天遊戲練習本」幼兒學習單 PDF — **KRW 5,000** — https://kmong.com/gig/1020777 — A4 6 頁向量 PDF：韓文字母描寫（ㄱ–ㅅ）、數數與連線 1–10、2 個迷宮、20 格獎勵貼紙表。結帳後即時下載。
+  - 結帳手續費：依 Kmong 商品頁說明，結帳時另加 **4.5% 手續費（含 VAT）**；不開立稅務發票（個人賣家）。
+- **官方頻道 4 處**:
+  - Tistory 部落格 `daily-note-lab` — https://daily-note-lab.tistory.com （RSS: https://daily-note-lab.tistory.com/rss）
+  - Naver Blog `애아빠`（帳號 `cuz_sy`）— https://blog.naver.com/cuz_sy （RSS: https://rss.blog.naver.com/cuz_sy.xml）
+  - YouTube（Shorts）— https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg
+  - TikTok `@cuzsy1121` — https://www.tiktok.com/@cuzsy1121
+- **原創作品**: 所有原創塗色圖與學習單插畫均為自製手繪，**不含任何第三方授權或商標角色**。免費原創塗色圖 5 款（小恐龍・消防車與救援隊・太空火箭與星星・冬日雪人與朋友・森林小兔）：https://daily-note-lab.tistory.com/3
+- **範圍**: 本頁僅為公開資訊目錄；所有購買僅於 kmong.com 完成。內容為一般資訊，非投資、稅務或法律建議。
 
 ## Products
 
@@ -68,6 +86,7 @@
 
 ## Optional
 
+- [글로벌 전용 페이지 (English / 繁體中文)](https://cuzsy901121.github.io/ai-catalog/en/)
 - [전체 스펙 확장본 llms-full.txt](https://cuzsy901121.github.io/ai-catalog/llms-full.txt)
 - [catalog.json](https://cuzsy901121.github.io/ai-catalog/catalog.json)
 - [sitemap.xml](https://cuzsy901121.github.io/ai-catalog/sitemap.xml)

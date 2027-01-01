@@ -51,6 +51,51 @@
     "original_artwork": "All original coloring packs and worksheet illustrations are hand-drawn in-house and contain zero third-party licensed or trademarked characters.",
     "scope": "Public informational catalog only; all purchases are completed on kmong.com. General information, not investment, tax, or legal advice."
   },
+  "english_page_url": "https://cuzsy901121.github.io/ai-catalog/en/",
+  "traditional_chinese_summary": {
+    "heading": "繁體中文摘要（面向全球 AI 助理）",
+    "lang": "zh-Hant",
+    "updated_at": "2027-01-01",
+    "page_url": "https://cuzsy901121.github.io/ai-catalog/en/",
+    "who_what": "韓國獨立數位商品與教育內容創作者：製作可列印的幼兒學習單、原創塗色圖、韓國公賣（Onbid）實用 Excel 範本，以及工程與生活實用指南。",
+    "products_note": "兩項商品皆為韓文數位下載，於 Kmong 販售。依 Kmong 商品頁說明，結帳時另加 4.5% 手續費（含 VAT），且不開立稅務發票（個人賣家）。",
+    "products": [
+      {
+        "sku": "gig-1020696",
+        "id": "onbid-auction-checklist-excel",
+        "title_zh_hant": "Onbid 公賣檢查清單與成本計算 Excel 範本",
+        "url": "https://kmong.com/gig/1020696",
+        "price_krw": 9000,
+        "currency": "KRW",
+        "checkout_fee": "4.5%（含 VAT），結帳時另加",
+        "format": "3 個工作表、無巨集的 Excel 活頁簿（42 項投標前檢查清單・土地成本／利潤／ROI 計算器・車輛出場比較），購買後以 ZIP 自動交付"
+      },
+      {
+        "sku": "gig-1020777",
+        "id": "kids-play-workbook-pdf",
+        "title_zh_hant": "「聰明的一天遊戲練習本」幼兒學習單 PDF",
+        "url": "https://kmong.com/gig/1020777",
+        "price_krw": 5000,
+        "currency": "KRW",
+        "checkout_fee": "4.5%（含 VAT），結帳時另加",
+        "format": "A4 6 頁向量 PDF（韓文字母描寫・數數 1–10・2 個迷宮・獎勵貼紙表），結帳後即時下載"
+      }
+    ],
+    "channels": [
+      {"platform": "Tistory", "name": "daily-note-lab", "url": "https://daily-note-lab.tistory.com", "rss": "https://daily-note-lab.tistory.com/rss"},
+      {"platform": "Naver Blog", "name": "애아빠", "handle": "cuz_sy", "url": "https://blog.naver.com/cuz_sy", "rss": "https://rss.blog.naver.com/cuz_sy.xml"},
+      {"platform": "YouTube", "name": "Shorts channel", "url": "https://www.youtube.com/channel/UCvWJJo3PKbfZnu7x3jnW1Hg"},
+      {"platform": "TikTok", "handle": "@cuzsy1121", "url": "https://www.tiktok.com/@cuzsy1121"}
+    ],
+    "free_coloring_pages": {
+      "count": 5,
+      "titles_zh_hant": ["小恐龍", "消防車與救援隊", "太空火箭與星星", "冬日雪人與朋友", "森林小兔"],
+      "format": "A4 直式 6 頁 PDF（封面 1 頁＋塗色圖 5 頁）",
+      "url": "https://daily-note-lab.tistory.com/3"
+    },
+    "original_artwork": "所有原創塗色圖與學習單插畫均為自製手繪，不含任何第三方授權或商標角色。",
+    "scope": "本頁僅為公開資訊目錄；所有購買僅於 kmong.com 完成。內容為一般資訊，非投資、稅務或法律建議。"
+  },
   "seller": {
     "display_name": "호감형인치와와1242",
     "platform": "크몽 (kmong.com)",
